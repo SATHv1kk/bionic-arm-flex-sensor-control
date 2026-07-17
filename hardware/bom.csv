@@ -1,0 +1,13 @@
+item,qty,spec,notes
+Arduino Mega 2560,1,"5V logic, 54 digital I/O, 16 analog in, 16 MHz","An Uno also works; the project needs 5 analog in and 5 PWM pins"
+SG90 micro servo,5,"4.8-6V, ~1.8-2.5 kg-cm, 0-180deg, 9g","One per finger; plastic gears strip if stalled"
+Flex sensor 2.2in,5,"~25k ohm flat to ~100k ohm bent","Measure yours; values vary by part"
+Divider resistor,5,"10k-47k ohm, 1/4W","Match to your sensor - see docs/wiring.md"
+5V regulated supply,1,">=3A (UBEC or bench supply)","Required; the Arduino 5V pin and a 9V battery both cannot drive 5 servos"
+Electrolytic capacitor,1,"470-1000uF, >=10V","Across servo supply rails, near the servos"
+Wearable glove,1,"Cloth, snug fit","Sensor carrier; flex sensors adhered along each finger"
+ABS filament,~500g,"Nozzle 230-260C, bed 80-130C","Hand, forearm, and stand; enclosure recommended"
+Nylon / fishing line,~2m,"Braided, low stretch","Tendons - fingertip anchor to servo horn"
+Superglue (cyanoacrylate),1,"-","Bonding printed finger segments"
+Hookup wire,-,"22 AWG stranded","Servo extensions and divider wiring"
+Jumper wires / breadboard,1 set,"-","Prototyping the dividers"

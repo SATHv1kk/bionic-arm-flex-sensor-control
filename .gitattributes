@@ -1,0 +1,17 @@
+# Normalise line endings in text files
+* text=auto eol=lf
+
+# Arduino sources
+*.ino text eol=lf
+*.h   text eol=lf
+*.md  text eol=lf
+*.csv text eol=lf
+
+# Binary assets
+*.jpeg binary
+*.jpg  binary
+*.png  binary
+*.pdf  binary
+*.f3d  binary
+*.stl  binary
+*.step binary

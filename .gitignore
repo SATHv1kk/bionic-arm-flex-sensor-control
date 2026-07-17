@@ -1,0 +1,33 @@
+# Arduino build output
+build/
+*.hex
+*.elf
+*.o
+*.d
+.build/
+
+# Arduino IDE 2.x
+.theia/
+.vscode/
+!.vscode/extensions.json
+
+# CAD backups and locks
+*.f3d.bak
+*.sldprt.bak
+*.sldasm.bak
+~$*
+
+# Slicer output
+*.gcode
+
+# OS cruft
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+._*
+
+# Editors
+*.swp
+*~
