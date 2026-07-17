@@ -114,7 +114,3 @@ These are real defects in the original as-built sketch, kept in the repo as a re
 ## References
 
 The literature this project was built on is listed in [`docs/references.md`](docs/references.md).
-
----
-
-© 2022 Sathvik Koti. All rights reserved. No license is granted for reuse at this time.
