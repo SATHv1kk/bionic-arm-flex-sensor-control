@@ -2,7 +2,7 @@
 
 A glove-controlled bionic hand. Five flex sensors sewn to a wearable glove are read by an Arduino, and each sensor drives one servo in a 3D-printed hand. The servos pull nylon tendons routed through the fingers, so the printed hand copies the wearer's finger movement in real time.
 
-**Sathvik Koti** — CAD, firmware, fabrication, and assembly.
+**Sathvik** — CAD, firmware, fabrication, and assembly.
 Design Project V (MHB4439), B.Tech Mechatronics, Hindustan Institute of Technology and Science, November 2022.
 
 ![The assembled hand on its stand](images/build-hand-on-stand.jpeg)

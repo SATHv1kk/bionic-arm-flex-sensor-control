@@ -1,5 +1,5 @@
 // Bionic Arm Control Using Flex Sensor
-// Sathvik Koti, 2022
+// Sathvik, 2022
 //
 // Reads five flex sensors on a glove and drives five servos that tendon the
 // fingers of a 3D-printed hand. One sensor drives one servo.

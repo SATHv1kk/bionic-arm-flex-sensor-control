@@ -1,5 +1,5 @@
 // Flex sensor calibration utility
-// Sathvik Koti, 2022
+// Sathvik, 2022
 //
 // Prints the live and running min/max raw ADC value for each of the five flex
 // sensors. Use it to obtain the rawStraight / rawBent numbers that go into
