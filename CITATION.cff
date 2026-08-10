@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+title: Bionic Arm Control Using Flex Sensor
+message: >-
+  If you use this software or reference this work, please cite it
+  using the metadata from this file.
+type: software
+authors:
+  - given-names: Sathvik
+    affiliation: Hindustan Institute of Technology and Science
+abstract: >-
+  A glove-controlled bionic hand. Five flex sensors sewn onto a
+  wearable glove are read by an Arduino, and each one drives a servo
+  in a 3D-printed hand; the servos pull nylon tendons routed through
+  the fingers so the printed hand mirrors the wearer's finger
+  movement in real time. Designed in Autodesk Fusion 360 and printed
+  in ABS for impact strength.
+keywords:
+  - prosthetics
+  - bionic hand
+  - flex sensor
+  - Arduino
+  - 3D printing
+  - tendon-driven mechanism
+  - wearable robotics
+  - mechatronics
+license: MIT
+repository-code: 'https://github.com/SATHv1kk/bionic-arm-flex-sensor-control'
+references:
+  - type: generic
+    title: Design Project V
+    abbreviation: MHB4439
+    authors:
+      - given-names: Sathvik
+    institution:
+      name: Hindustan Institute of Technology and Science
+      address: Padur
+      city: Chennai
+      country: IN
+    department: Department of Mechatronics Engineering
+    year: 2022
+    month: 11
